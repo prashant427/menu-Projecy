@@ -16,7 +16,7 @@ const ItemCard = (props) => {
             <h3 className='  text-md '>{props.item.medium}</h3>
         </div>
         </div>
-        <div id="item details" className=' w-full h-20 bg-white rounded-b-lg  flex flex-col justify-center items-center '>
+        <div id="item details" className=' w-full h-20  rounded-b-lg  flex flex-col justify-center items-center '>
             <h2 className=' text-xl font-semibold text-[#333333] capitalize '>{props.item.name}</h2>
         </div>
       

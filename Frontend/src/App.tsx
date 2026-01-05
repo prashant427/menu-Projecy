@@ -33,9 +33,9 @@ function App() {
   return (
     <div id="main" className='mx-auto w-full min-h-screen flex flex-col '>
       <Navbar />
-      <MenuCard data={ice_coffee} />
-      <MenuCard data={non_coffee} />
-      <MenuLinner data={fruty_soda} />
+      <MenuCard data={ice_coffee} color="#EBDDD0" />
+      <MenuCard data={non_coffee}  color="#D6E4E5" />
+      <MenuLinner data={fruty_soda}  color="#EBDDD0" />
       <div id="addon" className='w-full  bg-gray-800 flex flex-wrap justify-center gap-10  mt-10  p-10'>
         <div id="addon">
           <h1 className='capitalize text-white text-6xl font-bold'>add ons</h1>

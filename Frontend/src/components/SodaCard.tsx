@@ -9,11 +9,11 @@
                     <div className='      '>
                     <h3 className=' text-center capitalize mb-3 text-xs'>fruty</h3>
                     <div className='flex gap-1  '>
-                    <div className='w-10 h-10 bg-gray-300 rounded-full mt-1 mb-1 relative flex items-center justify-center '>
+                    <div className='w-10 h-10 bg-gray-400 rounded-full mt-1 mb-1 relative flex items-center justify-center '>
                         <h3 className='absolute -top-5  text-xs capitalize'>small</h3>
                         <p className='text-xs'>{props.item.small}</p>
                     </div>
-                    <div className='w-10 h-10  bg-gray-700   rounded-full mt-1 mb-1 relative flex items-center justify-center '>
+                    <div className='w-10 h-10  bg-gray-400   rounded-full mt-1 mb-1 relative flex items-center justify-center '>
                         <h3 className='absolute -top-5  text-xs capitalize'>medium</h3>
                         <p className='text-xs'>{props.item.medium}</p>
                     </div>
@@ -23,11 +23,11 @@
                     <div className='  top-0 right-4  '>
                     <h3 className=' text-center capitalize mb-3 text-xs'>fruty soda</h3>
                     <div className='flex gap-1  '>
-                    <div className='w-10 h-10 bg-gray-300 rounded-full mt-1 mb-1 relative flex items-center justify-center '>
+                    <div className='w-10 h-10 bg-gray-400 rounded-full mt-1 mb-1 relative flex items-center justify-center '>
                         <h3 className='absolute -top-5  text-xs capitalize'>small</h3>
                         <p className='text-xs'>{props.item.sodaSmall}</p>
                     </div>
-                    <div className='w-10 h-10  bg-gray-700   rounded-full mt-1 mb-1 relative flex items-center justify-center '>
+                    <div className='w-10 h-10  bg-gray-400   rounded-full mt-1 mb-1 relative flex items-center justify-center '>
                         <h3 className='absolute -top-5  text-xs capitalize'>medium</h3>
                         <p className='text-xs'>{props.item.sodaMedium}</p>
                     </div>
