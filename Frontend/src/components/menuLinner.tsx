@@ -1,20 +1,47 @@
-import React from 'react'
-import SodaCard from '../components/SodaCard'
+import React, { useEffect, useState } from "react";
+import SodaCard from "../components/SodaCard";
+import { fetchTable } from "../utils/apiCall";
 
-const MenuLinner = ( { data, color } ) => {
-    console.log(data,"fruty and soda data");
+const MenuLinner = ({ data, color = "#C9D6D5", name }) => {
+  const [items, setItems] = useState([]);
+
+  useEffect(() => {
+    fetchTable(data).then(setItems);
+  }, [data]);
+
   return (
-    <div className='w-full h-full bg-[#C9D6D5] py-10 '>
-        <div id="title">
-        <h1 className='text-4xl font-bold text-center border-b  mt-10 mb-5 text-[#333333] font-serif capitalize'>fruty and soda</h1>
+    <div
+      className="w-full min-h-screen py-5"
+      style={{ backgroundColor: color }}
+    >
+      {/* Title */}
+      <div id="title">
+        <h1 className="text-4xl font-bold text-center border-b  mb-8 text-[#333333] font-serif capitalize">
+          {name}
+        </h1>
       </div>
-      <div className='w-full  flex justify-center flex-wrap gap-10 px-10 *: '>
-        {data && data.map( ( item ) => (
-            <SodaCard key={item.id} item={item} />
-        ) )}
+
+      {/* GRID CONTAINER */}
+      <div
+        id="cards-container"
+        className="
+
+          grid
+          place-items-center
+
+          /* Portrait */
+          grid-cols-2
+
+          /* Landscape / wide */
+          lg:grid-cols-4
+        "
+      >
+        {items.map((item) => (
+          <SodaCard key={item.id} item={item} />
+        ))}
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default MenuLinner
+export default MenuLinner;

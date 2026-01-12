@@ -1,75 +1,67 @@
-    import React from 'react'
-    import cup from '../assets/soda.jpeg'
-    const SodaCard = (props) => {
-        console.log(props.item,"soda card props");
-    return (
-        
-            <div key={props.key} className='lg:w-[20%]  xs:w-full h-[10%] rounded-lg   '>
-                <div className='w-full  flex  justify-between items-center   '>
-                    <div className='      '>
-                    <h3 className=' text-center capitalize mb-3 text-xs'>fruty</h3>
-                    <div className='flex gap-1  '>
-                    <div className='w-10 h-10 bg-gray-400 rounded-full mt-1 mb-1 relative flex items-center justify-center '>
-                        <h3 className='absolute -top-5  text-xs capitalize'>small</h3>
-                        <p className='text-xs'>{props.item.small}</p>
-                    </div>
-                    <div className='w-10 h-10  bg-gray-400   rounded-full mt-1 mb-1 relative flex items-center justify-center '>
-                        <h3 className='absolute -top-5  text-xs capitalize'>medium</h3>
-                        <p className='text-xs'>{props.item.medium}</p>
-                    </div>
-                    </div>
-                    </div>
+import React from "react";
+import cup from "../assets/soda.png";
+import "../soda.css";
 
-                    <div className='  top-0 right-4  '>
-                    <h3 className=' text-center capitalize mb-3 text-xs'>fruty soda</h3>
-                    <div className='flex gap-1  '>
-                    <div className='w-10 h-10 bg-gray-400 rounded-full mt-1 mb-1 relative flex items-center justify-center '>
-                        <h3 className='absolute -top-5  text-xs capitalize'>small</h3>
-                        <p className='text-xs'>{props.item.sodaSmall}</p>
-                    </div>
-                    <div className='w-10 h-10  bg-gray-400   rounded-full mt-1 mb-1 relative flex items-center justify-center '>
-                        <h3 className='absolute -top-5  text-xs capitalize'>medium</h3>
-                        <p className='text-xs'>{props.item.sodaMedium}</p>
-                    </div>
-                    </div>
-                    </div>
+const SodaCard = ({ item }) => {
+  return (
+    <div
+      id="soda_container"
+      className="
+      
 
-                </div>
-            <div id="itemImg container" className='w-full rounded-lg overflow-hidden relative  '>
-                {/* <div className='      '>
-                    <h3 className=' text-center capitalize mb-3 text-xs'>fruty</h3>
-                    <div className='flex gap-1  '>
-                    <div className='w-10 h-10 bg-gray-300 rounded-full mt-1 mb-1 relative '>
-                        <h3 className='absolute -top-5  text-xs capitalize'>small</h3>
-                    </div>
-                    <div className='w-10 h-10  bg-gray-700   rounded-full mt-1 mb-1 relative '>
-                        <h3 className='absolute -top-5  text-xs capitalize'>medium</h3>
-                    </div>
-                    </div>
-
-                </div>
-                <div className='absolute  top-0 right-4  '>
-                    <h3 className=' text-center capitalize mb-3 text-xs'>fruty soda</h3>
-                    <div className='flex gap-1  '>
-                    <div className='w-10 h-10 bg-gray-300 rounded-full mt-1 mb-1 relative '>
-                        <h3 className='absolute -top-5  text-xs capitalize'>small</h3>
-                    </div>
-                    <div className='w-10 h-10  bg-gray-700   rounded-full mt-1 mb-1 relative '>
-                        <h3 className='absolute -top-5  text-xs capitalize'>medium</h3>
-                    </div>
-                    </div>
-
-                </div> */}
-                <img src={cup} alt="cup" className=' w-full h-full object-cover '/>
+        aspect-[3/1]        
+      "
+    >
+      {/* TOP PRICE SECTION */}
+      <div className=" flex justify-between text-xs">
+        {/* FRUITY */}
+        <div className="flex flex-col items-center gap-2">
+          <h3 className="capitalize choose_text">fruity</h3>
+          <div className="flex gap-3">
+            <div className="price-circle">
+              <span className="label">S</span>
+              <span>{item.frutySmall}</span>
             </div>
-            <div id="item details" className=' w-full h-[30%] bg-white rounded-b-lg  flex flex-col justify-center items-center '>
-                <h2 className=' text-xl font-semibold capitalize text-[#333333] '>{props.item.name}</h2>
-
+            <div className="price-circle">
+              <span className="label">M</span>
+              <span>{item.frutyMedium}</span>
             </div>
+          </div>
         </div>
-    
-        
-    )
-    }
 
-    export default SodaCard
+        {/* FRUITY SODA */}
+        <div className="flex flex-col items-center gap-2">
+          <h3 className="capitalize choose_text">soda</h3>
+          <div className="flex gap-3">
+            <div className="price-circle">
+              <span className="label">S</span>
+              <span>{item.sodaSmall}</span>
+            </div>
+            <div className="price-circle">
+              <span className="label">M</span>
+              <span>{item.sodaMedium}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* IMAGE */}
+      <div id="image_contanior" className="flex-1 flex items-center justify-center ">
+        <img
+          src={cup}
+          alt="soda"
+          className="w-full h-full object-contain"
+        />
+      </div>
+
+      {/* ITEM NAME */}
+      <div className=" flex justify-center items-center">
+        <h3 id="item_name" className="text-lg font-semibold capitalize text-[#333333] text-center">
+          {item.name}
+        </h3>
+      </div>
+    </div>
+  );
+};
+
+export default SodaCard;
